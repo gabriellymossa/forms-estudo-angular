@@ -1,46 +1,55 @@
-# FormsProject
+# FormsProject 🚀
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.12.
+**Descrição do projeto**
 
-## Development server
+Projeto de estudo em Angular voltado para a criação e experimentação com formulários e componentes reutilizáveis. A aplicação funciona como um laboratório prático — inclui uma tela inicial finalizada, páginas como Home, Sobre e Serviços Prestados, exemplos de consumo de serviços HTTP e organização de estilos com SCSS; a tela de cadastro (formulários *template-driven*) ainda está em construção.
 
-To start a local development server, run:
+---
+
+**Status do projeto** 🔧
+
+- **Em desenvolvimento** — funcionalidades principais implementadas; testes unitários configurados.
+
+---
+
+**Lista de funcionalidades** ✅
+
+- Páginas: `Home`, `Sobre`, `Serviços Prestados`, `Not Found`.
+- Componentes reutilizáveis (ex.: `novo-componente`).
+- Formulários com abordagem *template-driven* (`template-driven-forms`).
+- Consumo de serviços/HTTP (ex.: `consume-service`).
+- Rotas configuradas (arquivo `app.routes.ts`).
+- Estilização com SCSS organizada por tema e layout.
+- Testes unitários com Karma/Jasmine.
+
+---
+
+**Acesso ao projeto** 🔑
+
+Para rodar o projeto localmente:
 
 ```bash
+# clonar o repositório
+git clone <REPO_URL>
+cd forms-project-angular
+
+# instalar dependências
+npm install
+
+# iniciar servidor de desenvolvimento
+npm start
+# ou
 ng serve
+
+# abrir no navegador
+# http://localhost:4200/
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Executar testes:
 
 ```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
+npm test
+# ou
 ng test
 ```
 
