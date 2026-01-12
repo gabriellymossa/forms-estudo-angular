@@ -1,0 +1,51 @@
+<h1>Services</h1>
+
+
+<h3>Get list</h3>
+@if(getTaskList(); as data) {
+  <ul>
+    @for( item of data; track item ){
+      <li>{{ item.id }} - {{ item.title }} - <button (click)="httpTaskDelete(item.id)"> Delete </button></li>
+    } @empty {
+      <li> Sem dados carregados! </li>
+    }
+  </ul>
+} @else {
+  <ul>
+    <li> Loading... </li>
+  </ul>
+}
+@if( getTaskListError() ){
+  <p> {{ getTaskListError() }} </p>
+}
+
+@if( getTaskDeleteError() ){
+  <p> {{ getTaskDeleteError() }} </p>
+}
+
+
+<h3>Get item ID</h3>
+@if(getTaskId(); as data){
+  <p>Get por ID: {{ data.id }} - {{ data.title}}</p>
+}@else {
+  {{ getTaskIdError() }}
+}
+
+<h3>Post create</h3>
+<input type="text" #createTitle placeholder="Add title"/>
+<button (click)="httpTaskCreate(createTitle.value)"> Create </button>
+@if( getTaskCreateError() ){
+  <p> {{ getTaskCreateError() }} </p>
+}
+
+
+<!-- PUT atualiza tudo e o PATCH atualiza apenas um pedaço do código -->
+<h3>Patch Update</h3>
+<input type="text" #updateId placeholder="Add id"/>
+<input type="text" #updateTitle placeholder="Add title"/>
+<button (click)="httpTaskUpdate(updateId.value, updateTitle.value)"> Update </button>
+@if( getTaskUpdateError() ){
+  <p> {{ getTaskUpdateError() }} </p>
+}
+
+
